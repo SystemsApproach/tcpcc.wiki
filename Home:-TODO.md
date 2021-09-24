@@ -12,7 +12,7 @@ Chapter 2
 Chapter 3
 * Section 3.2: Talk about the lack of a rigorous definition for stability, 
   persistent queues, and how that impacts our ability to make purely 
-  quantitative comparison difficult.
+  quantitative comparisons.
 
 * Section 3.3: 
   * Broaden to include a discussion of TCP friendliness?
