@@ -24,12 +24,14 @@ Chapter 4
 
 Chapter 5
 * Section 5.2: Currently incomplete.
+  * Talk about Westwood here or in 6.2 (with LEDBAT)?
+  * Talk about NV here on in 6.1 (with DCTCP)?
 
 * Section 5.3: Discussion of BBR is too thin, and misses recent changes.
 
 Chapter 6
+* Throughout: Focus on Variant or Problem Domain?
 * Add a section on OnRamp (about transient approaches)
-
 * Add a section on TCP Friendliness (reconcile with 3.3)
 
 Chapter 7
