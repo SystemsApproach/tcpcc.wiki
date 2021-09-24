@@ -28,9 +28,9 @@ Chapter 5
 * Section 5.3: Discussion of BBR is too thin, and misses recent changes.
 
 Chapter 6
-* Section 6.x: Add a section on OnRamp (about transient approaches)
+* Add a section on OnRamp (about transient approaches)
 
-* Section 6.y: Add a section on TCP Friendliness (reconcile with 3.3)
+* Add a section on TCP Friendliness (reconcile with 3.3)
 
 Chapter 7
 
