@@ -15,7 +15,7 @@ Chapter 3
   quantitative comparisons.
 
 * Section 3.3: 
-  * Broaden to include a discussion of TCP friendliness here or Ch6?
+  * Broaden to include a discussion of TCP friendliness here or Ch7?
   * Should we give concrete measures of harm?
 
 Chapter 4
@@ -24,17 +24,17 @@ Chapter 4
 
 Chapter 5
 * Section 5.2: Currently incomplete.
-  * Talk about Westwood here or in 6.2 (with LEDBAT)?
-  * Talk about NV here on in 6.1 (with DCTCP)?
+  * Talk about Westwood here or in 7.2 (with LEDBAT)?
+  * Talk about NV here on in 7.1 (with DCTCP)?
 
 * Section 5.3: Discussion of BBR is too thin, and misses recent changes.
 
 Chapter 6
-* Throughout: Emphasize domain-specific use case (and not just the Variant)
-* Add a section on OnRamp (about transient approaches)
-* Add a section on TCP Friendliness (reconcile with 3.3)
 
 Chapter 7
+* Throughout: Emphasize domain-specific use case (and not just the Variant)
+* Section 7.3: Complete section on OnRamp
+* Section 7.5: Complete section on TCP Friendliness (reconcile with 3.3)
 
 Chapter 8
 * Potentially include a chapter devoted to evaluation tools.
