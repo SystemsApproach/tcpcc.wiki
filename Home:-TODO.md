@@ -6,8 +6,8 @@ Chapter 1
 * Section 1.1: Reconcile throughput curve with power curve in Section 3.2.
 
 Chapter 2
-* Throughout: Look for opportunities to either trim or strengthen the 
-  connection to congestion.
+* Throughout: Look for opportunities to either trim material or strengthen 
+  the connection to congestion.
 
 Chapter 3
 * Section 3.2: Talk about the lack of a rigorous definition for stability, 
@@ -15,7 +15,7 @@ Chapter 3
   quantitative comparisons.
 
 * Section 3.3: 
-  * Broaden to include a discussion of TCP friendliness?
+  * Broaden to include a discussion of TCP friendliness here or Ch6?
   * Should we give concrete measures of harm?
 
 Chapter 4
@@ -30,7 +30,7 @@ Chapter 5
 * Section 5.3: Discussion of BBR is too thin, and misses recent changes.
 
 Chapter 6
-* Throughout: Focus on Variant or Problem Domain?
+* Throughout: Emphasize domain-specific use case (and not just the Variant)
 * Add a section on OnRamp (about transient approaches)
 * Add a section on TCP Friendliness (reconcile with 3.3)
 
