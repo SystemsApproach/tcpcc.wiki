@@ -33,8 +33,8 @@ Chapter 6
 
 Chapter 7
 * Throughout: Emphasize domain-specific use case (and not just the Variant)
-* Section 7.3: Complete section on OnRamp
-* Section 7.5: Complete section on TCP Friendliness (reconcile with 3.3)
+* Consider adding a section on OnRamp
+* Section 7.4: Complete section on TCP Friendliness (reconcile with 3.3) **[first pass done]**
 
 Chapter 8
 * Potentially include a chapter devoted to evaluation tools.
