@@ -10,12 +10,16 @@ Chapter 2
   the connection to congestion.
 
 Chapter 3
+
+* Section 3.1 The discussion of DASH seems somewhat redundant with 7.4.
+  The later section seems like the more appropriate place since that's 
+  where we also talk about QUIC and TFRC.
+
 * Section 3.2: Talk about the lack of a rigorous definition for stability, 
   persistent queues, and how that impacts our ability to make purely 
   quantitative comparisons.
 
 * Section 3.3: 
-  * Broaden to include a discussion of TCP friendliness here or Ch7?
   * Should we give concrete measures of harm?
 
 Chapter 4
@@ -33,7 +37,7 @@ Chapter 6
 
 Chapter 7
 * Consider adding a section on OnRamp
-* Section 7.4: Complete section on TCP Friendliness (reconcile with 3.3) **[first pass done]**
+* Section 7.4: Complete section on TCP Friendliness (reconcile DASH discussion with 3.1) **[first pass done]**
 
 Chapter 8
 * Potentially include a chapter devoted to evaluation tools.
