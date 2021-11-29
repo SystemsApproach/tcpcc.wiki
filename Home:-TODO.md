@@ -20,7 +20,6 @@ Chapter 4
 
 Chapter 7
 * Consider adding a section on OnRamp
+* Consider adding a section on Cellular Networks
 
-Chapter 8
-* Potentially include a chapter devoted to evaluation tools.
 
