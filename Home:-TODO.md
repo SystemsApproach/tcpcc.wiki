@@ -5,10 +5,6 @@ here:
 Throughout
 * Consistent use of ``cwnd`` versus ``CongestionWindow``.
 
-Chapter 2
-* Throughout: Look for opportunities to either trim material or strengthen 
-  the connection to congestion.
-
 Chapter 3
 
 * Section 3.2: Talk about the lack of a rigorous definition for stability, 
@@ -21,10 +17,6 @@ Chapter 3
 Chapter 4
 * Section 4.5: A figure (receive buffer with gaps) might be helpful 
   for both SACK and NewReno.
-
-Chapter 5
-
-Chapter 6
 
 Chapter 7
 * Consider adding a section on OnRamp
