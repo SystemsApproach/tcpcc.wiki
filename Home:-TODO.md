@@ -2,7 +2,8 @@ Welcome to the tcpcc wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here:
 
-Chapter 1
+Throughout
+* Consistent use of ``cwnd`` versus ``CongestionWindow``.
 
 Chapter 2
 * Throughout: Look for opportunities to either trim material or strengthen 
