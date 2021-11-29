@@ -20,7 +20,7 @@ Chapter 4
   for both SACK and NewReno.
 
 Chapter 7
-* Consider adding a section on OnRamp
-* Consider adding a section on Cellular Networks
+* Consider adding a section on OnRamp (https://cs.nyu.edu/~anirudh/onramp.pdf)
+* Consider adding a section on Cellular Networks (https://arxiv.org/abs/2002.03475)
 
 
