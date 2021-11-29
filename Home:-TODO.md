@@ -31,7 +31,7 @@ Chapter 5
   * Talk about Westwood here or in 7.2 (with LEDBAT)?
   * Talk about NV here on in 7.1 (with DCTCP)?
 
-* Section 5.3: Discussion of BBR is too thin, and misses recent changes.
+* Section 5.3: Discussion of BBR is too thin, and misses recent changes. **[first pass done]**
 
 Chapter 6
 
