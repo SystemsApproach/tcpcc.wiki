@@ -2,9 +2,6 @@ Welcome to the tcpcc wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here:
 
-Throughout
-* Consistent use of ``cwnd`` versus ``CongestionWindow``.
-
 Chapter 3
 
 * Section 3.2: Talk about the lack of a rigorous definition for stability, 
@@ -19,6 +16,7 @@ Chapter 4
   for both SACK and NewReno.
 
 Chapter 7
+* Should we be consistent with the rest of the book using ``CongestionWindow`` (vs ``cwnd``)?
 * Consider adding a section on OnRamp (https://cs.nyu.edu/~anirudh/onramp.pdf)
 * Consider adding a section on Cellular Networks (https://arxiv.org/abs/2002.03475)
 
