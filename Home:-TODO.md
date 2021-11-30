@@ -4,7 +4,6 @@ here:
 
 Throughout
 * Consistent use of ``cwnd`` versus ``CongestionWindow``.
-* Consistent look-and-feel across the set of figures.
 
 Chapter 3
 
