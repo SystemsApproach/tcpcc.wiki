@@ -3,9 +3,7 @@ this pre-release draft. A summary of the current todo-list is recorded
 here:
 
 Chapter 3
-
-* Section 3.3: 
-  * Should we give concrete measures of harm?
+* Section 3.3: Consider giving concrete measures of harm.
 
 Chapter 4
 * Section 4.5: A figure (receive buffer with gaps) might be helpful 
