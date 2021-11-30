@@ -4,10 +4,6 @@ here:
 
 Chapter 3
 
-* Section 3.2: Talk about the lack of a rigorous definition for stability, 
-  persistent queues, and how that impacts our ability to make purely 
-  quantitative comparisons.
-
 * Section 3.3: 
   * Should we give concrete measures of harm?
 
