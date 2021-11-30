@@ -16,7 +16,6 @@ Chapter 4
   for both SACK and NewReno.
 
 Chapter 7
-* Should we be consistent with the rest of the book using ``CongestionWindow`` (vs ``cwnd``)?
 * Consider adding a section on OnRamp (https://cs.nyu.edu/~anirudh/onramp.pdf)
 * Consider adding a section on Cellular Networks (https://arxiv.org/abs/2002.03475)
 
