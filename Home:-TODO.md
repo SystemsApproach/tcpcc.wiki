@@ -12,7 +12,8 @@ Chapter 4
 Chapter 7
 * Consider adding a section on OnRamp (https://cs.nyu.edu/~anirudh/onramp.pdf)
 * Consider adding a section on Cellular Networks
-   * Cross-layer optimization -- https://arxiv.org/abs/2002.03475
-   * Bufferbloat problem -- https://conferences.sigcomm.org/sigcomm/2012/paper/cellnet/p1.pdf
+   * Describe problem -- https://conferences.sigcomm.org/sigcomm/2012/paper/cellnet/p1.pdf
+   * Example solution -- https://arxiv.org/abs/2002.03475
+
 
 
